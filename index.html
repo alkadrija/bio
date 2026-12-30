@@ -75,6 +75,28 @@
 			#header nav ul li a.hi { height: 44px; }
 			#header nav a.icon, #header nav a.icon:before { width: 48px; height: 48px; line-height: 48px; }
 			#header nav a.icon:before { display: block; }
+			#header { flex-wrap: wrap; row-gap: 1.2em; }
+			#header > div.actions { flex: 0 0 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.8em 2em; border-top: 1px solid rgba(255, 255, 255, 0.25); padding-top: 1.2em; }
+			#header .actions nav, #header .actions nav ul { margin: 0; }
+			#header .actions .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5em; list-style: none; margin: 0; padding: 0; }
+			#main { padding-top: 3.5em; padding-bottom: 3.5em; }
+			#footer { position: absolute; bottom: 0.6em; left: 0; width: 100%; margin: 0; }
+			@media screen and (max-width: 980px) {
+				#header { row-gap: 0; }
+				#header > div.actions { flex: none; width: 100%; padding-top: 0.8em; margin-top: 0.8em; }
+				#main { padding: 2.2em 0.8em; }
+			}
+			#header .actions nav ul, #header .actions nav ul li { height: 48px; }
+			#header .actions nav ul li a { margin: 0; }
+			#header .actions { padding-bottom: 0; }
+			#footer { position: absolute; top: auto; bottom: 8px; height: auto; padding: 0; line-height: 1.4; transform: none; }
+			@media screen and (max-width: 980px) {
+				#header, .about, #header .about p { text-align: center; }
+				#header .actions .tags { gap: 0.4em; }
+			}
+			@media screen and (max-width: 736px) {
+				#header .actions .tags { display: grid; grid-template-columns: repeat(3, auto); justify-content: center; }
+			}
 		</style>
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<!-- Google Tag Manager -->
@@ -127,17 +149,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 						<p class="place">Prishtina,&nbsp;Kosovo</p>
 						<p>SEO by day &nbsp;&bull;&nbsp; alien by night</p>
 							<p>Got a ranking mystery?</p>
+						</div>
+						<div class="about">
+							<p>I spend my days making websites easier to find, by search engines, AI assistants and the occasional human. That means technical fixes, content and a lot of saying “it depends” before explaining what it depends on.</p>
+						</div>
+					<div class="actions">
 							<nav>
 							<ul>
 								<li><a href="https://www.linkedin.com/in/alikadrija/" target="_blank" class="icon brands fa-linkedin-in" aria-label="LinkedIn"><span class="label">Linkedin</span></a></li>
 								<li><a href="mailto:alikadrija.ak@gmail.com" class="hi" aria-label="Say hi by email">Say hi</a></li>
 							</ul>
 						</nav>
-						</div>
-						<div class="about">
-							<p>I spend my days making websites easier to find, by search engines, AI assistants and the occasional human. That means technical fixes, content and a lot of saying “it depends” before explaining what it depends on.</p>
-							<ul class="tags"><li>Technical SEO</li><li>Content</li><li>AI search</li></ul>
-						</div>
+							<ul class="tags"><li>Technical SEO</li><li>Content</li><li>AI search</li><li>GA4</li><li>GSC</li><li>GTM</li></ul>
+</div>
 					</header>
 
 				<!-- Footer -->
