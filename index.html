@@ -54,6 +54,27 @@
 				#header .about .tags { margin-top: 0.6em; }
 				#footer { margin-top: 0.5em; font-size: 0.8em; }
 			}
+			#overlay { background-color: rgba(0, 35, 55, 0.55); }
+			#header { max-width: 60em; padding: 2em; gap: 2.5em; background: rgba(8, 32, 46, 0.72); border-radius: 16px; }
+			.about { background: none; padding: 0 0 0 2.5em; border-radius: 0; border-left: 1px solid rgba(255, 255, 255, 0.25); }
+			#header p.role { font-weight: 700; }
+			#header p.place { font-size: 0.8em; }
+			#header nav ul { display: flex; justify-content: center; align-items: center; gap: 0.8em; margin: 0; padding: 0; }
+			#header nav ul li { display: flex; margin: 0; padding: 0; }
+			#header nav a.hi:before { content: none; }
+			#header nav ul li a.hi { white-space: nowrap; box-sizing: border-box; width: auto; height: auto; min-height: 44px; display: flex; align-items: center; padding: 0 1.6em; border: 0; border-radius: 2em; background: #fff; color: #0c2b3d; font-weight: 700; line-height: 1; }
+			#header nav a:focus-visible { outline: 3px solid #ffd54a; outline-offset: 3px; }
+			@media screen and (max-width: 980px) {
+				#header { flex-direction: column; max-width: 34em; gap: 0.8em; padding: 1.2em; }
+				#header > div { flex: none; width: 100%; }
+				.about { padding: 0.8em 0 0; border-left: 0; border-top: 1px solid rgba(255, 255, 255, 0.25); }
+			}
+			#header { position: static; top: 0; margin: 0; transform: none; }
+			#header p.role { font-size: 0.97em; }
+			#header nav ul li { align-items: center; }
+			#header nav ul li a.hi { height: 44px; }
+			#header nav a.icon, #header nav a.icon:before { width: 48px; height: 48px; line-height: 48px; }
+			#header nav a.icon:before { display: block; }
 		</style>
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<!-- Google Tag Manager -->
@@ -102,14 +123,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 					<header id="header">
 						<div>
 							<div class="name"><img class="photo" src="portrait.jpg" alt="Illustrated portrait of Ali Kadrija" width="600" height="600" /><h1>Ali Kadrija</h1></div>
-						<p>Senior SEO / GEO / AEO / AIO / E-I-E-I-O Specialist</p>
-						<p>Prishtina,&nbsp;Kosovo</p>
-						<p>SEO by day &nbsp;&bull;&nbsp; alien by night &nbsp;&bull;&nbsp; most of the time: it&nbsp;depends</p>
-							<p><strong>Got a ranking mystery? Say hi.</strong></p>
+						<p class="role">Senior SEO / GEO / AEO / AIO / <span style="white-space:nowrap">E-I-E-I-O</span> Specialist</p>
+						<p class="place">Prishtina,&nbsp;Kosovo</p>
+						<p>SEO by day &nbsp;&bull;&nbsp; alien by night</p>
+							<p>Got a ranking mystery?</p>
 							<nav>
 							<ul>
-								<li><a href="https://www.linkedin.com/in/alikadrija/" target="_blank" class="icon brands fa-linkedin-in"><span class="label">Linkedin</span></a></li>
-								<li><a href="mailto:alikadrija.ak@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+								<li><a href="https://www.linkedin.com/in/alikadrija/" target="_blank" class="icon brands fa-linkedin-in" aria-label="LinkedIn"><span class="label">Linkedin</span></a></li>
+								<li><a href="mailto:alikadrija.ak@gmail.com" class="hi" aria-label="Say hi by email">Say hi</a></li>
 							</ul>
 						</nav>
 						</div>
