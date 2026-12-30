@@ -11,12 +11,33 @@
 		<meta property="og:title" content="Ali Kadrija | Senior SEO Specialist" />
 		<meta property="og:description" content="Ali Kadrija is a Senior SEO Specialist, based in Prishtina, Kosovo. Get in touch by email or LinkedIn." />
 		<meta property="og:url" content="https://alkadrija.github.io/bio/" />
-		<meta property="og:image" content="https://alkadrija.github.io/bio/assets/css/images/bg.jpg" />
-		<meta name="twitter:card" content="summary_large_image" />
+		<meta property="og:image" content="https://alkadrija.github.io/bio/portrait.jpg" />
+		<meta name="twitter:card" content="summary" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<style>
 			#overlay { background-color: rgba(0, 35, 55, 0.4); }
 			#header p { opacity: 1; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35); }
+			html, body { height: auto; min-height: 100%; overflow: visible; overflow-x: hidden; background-color: #2f6f8c; }
+			#wrapper { position: relative; height: auto; min-height: 100vh; overflow: visible; }
+			#bg, #overlay { position: fixed; }
+			#main { position: relative; height: auto; min-height: 100vh; box-sizing: border-box; padding: 2em 1em; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+			#main:before { display: none; }
+			#header { display: flex; align-items: center; justify-content: center; gap: 3em; width: 100%; max-width: 62em; padding: 0; }
+			#header > div { flex: 1; min-width: 0; }
+			#header h1 { margin-top: 0.3em; }
+			#header p { margin: 0.4em 0 0; line-height: 1.6; }
+			#header nav { margin-top: 0.8em; }
+			.photo { width: 10em; height: 10em; border-radius: 50%; border: 3px solid #fff; }
+			.about { background: rgba(8, 32, 46, 0.72); border-radius: 12px; padding: 1.8em; text-align: left; }
+			#header .about p { margin: 0; }
+			#header .about .tags { display: flex; flex-wrap: wrap; gap: 0.5em; list-style: none; margin: 1.2em 0 0; padding: 0; }
+			.tags li { border: 1px solid rgba(255, 255, 255, 0.6); border-radius: 2em; padding: 0.1em 0.9em; font-size: 0.85em; }
+			#footer { position: static; margin-top: 2em; background: none; height: auto; }
+			@media screen and (max-width: 736px) {
+				#header { flex-direction: column; gap: 1.5em; }
+				#header > div { flex: none; width: 100%; }
+				.photo { width: 7.5em; height: 7.5em; }
+			}
 		</style>
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<!-- Google Tag Manager -->
@@ -31,6 +52,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "@context": "https://schema.org/",
   "@type": "Person",
   "name": "Ali Kadrija",
+  "image": "https://alkadrija.github.io/bio/portrait.jpg",
   "url": "https://alkadrija.github.io/bio/",
   "sameAs": [
   "https://www.linkedin.com/in/alikadrija/",
@@ -62,17 +84,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 				<!-- Header -->
 					<header id="header">
-						<h1>Ali Kadrija</h1>
-						<p>Senior SEO / GEO / AEO / AIO / E-I-E-I-O Specialist</p>
-						<p>Prishtina,&nbsp;Kosovo</p>
+						<div>
+							<img class="photo" src="portrait.jpg" alt="Illustrated portrait of Ali Kadrija" width="600" height="600" />
+							<h1>Ali Kadrija</h1>
+						<p>Senior SEO / GEO / AEO / AIO / E-I-E-I-O Specialist</p>
+						<p>Prishtina,&nbsp;Kosovo</p>
 						<p>SEO by day &nbsp;&bull;&nbsp; alien by night &nbsp;&bull;&nbsp; most of the time: it&nbsp;depends</p>
-						<p style="max-width: 34em; margin: 1em auto 0;">I spend my days making websites easier to find, by search engines, AI assistants and the occasional human. That means technical fixes, content and a lot of saying “it depends” before explaining what it depends on.</p>
-						<nav>
-							<ul>
-								<li><a href="https://www.linkedin.com/in/alikadrija/" target="_blank" class="icon brands fa-linkedin-in"><span class="label">Linkedin</span></a></li>
-								<li><a href="mailto:alikadrija.ak@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
+							<p><strong>Got a ranking mystery? Say hi.</strong></p>
+							<nav>
+							<ul>
+								<li><a href="https://www.linkedin.com/in/alikadrija/" target="_blank" class="icon brands fa-linkedin-in"><span class="label">Linkedin</span></a></li>
+								<li><a href="mailto:alikadrija.ak@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+							</ul>
 						</nav>
+						</div>
+						<div class="about">
+							<p>I spend my days making websites easier to find, by search engines, AI assistants and the occasional human. That means technical fixes, content and a lot of saying “it depends” before explaining what it depends on.</p>
+							<ul class="tags"><li>Technical SEO</li><li>Content</li><li>AI search</li></ul>
+						</div>
 					</header>
 
 				<!-- Footer -->
