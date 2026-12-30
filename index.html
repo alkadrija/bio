@@ -38,6 +38,22 @@
 				#header > div { flex: none; width: 100%; }
 				.photo { width: 7.5em; height: 7.5em; }
 			}
+			.name { display: flex; align-items: center; justify-content: center; gap: 0.8em; }
+			#header .name h1 { margin: 0; line-height: 1.2; white-space: nowrap; }
+			.name .photo { width: 4.5rem; height: 4.5rem; border-width: 2px; flex: none; }
+			#header nav ul li a { width: 3.2em; height: 3.2em; line-height: 3.2em; }
+			#footer { margin-top: 1em; }
+			#main { padding: 1em; }
+			@media screen and (max-width: 736px) {
+				#header { gap: 0.8em; font-size: clamp(12px, 2.1vh, 15px); }
+				#header p { margin-top: 0.25em; line-height: 1.45; }
+				#header nav { margin-top: 0.4em; }
+				#header .name h1 { font-size: 2.4em; }
+				.name .photo { width: 3em; height: 3em; font-size: 1em; }
+				.about { padding: 1em; }
+				#header .about .tags { margin-top: 0.6em; }
+				#footer { margin-top: 0.5em; font-size: 0.8em; }
+			}
 		</style>
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<!-- Google Tag Manager -->
@@ -85,8 +101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<!-- Header -->
 					<header id="header">
 						<div>
-							<img class="photo" src="portrait.jpg" alt="Illustrated portrait of Ali Kadrija" width="600" height="600" />
-							<h1>Ali Kadrija</h1>
+							<div class="name"><img class="photo" src="portrait.jpg" alt="Illustrated portrait of Ali Kadrija" width="600" height="600" /><h1>Ali Kadrija</h1></div>
 						<p>Senior SEO / GEO / AEO / AIO / E-I-E-I-O Specialist</p>
 						<p>Prishtina,&nbsp;Kosovo</p>
 						<p>SEO by day &nbsp;&bull;&nbsp; alien by night &nbsp;&bull;&nbsp; most of the time: it&nbsp;depends</p>
